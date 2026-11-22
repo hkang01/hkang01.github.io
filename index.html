@@ -18,13 +18,11 @@
 <main>
 
   <header class="intro">
-    <!-- To add a photo: save it as assets/profile.jpg (square, about 600 px) and remove this comment's markers.
-    <img class="photo" src="assets/profile.jpg" alt="Hyungkyu Kang" width="168" height="168">
-    -->
+    <img class="photo" src="assets/profile.jpg" alt="Portrait of Hyungkyu Kang" width="168" height="168">
     <div class="intro-text">
       <h1>Hyungkyu Kang</h1>
-      <p class="role">AI Research Engineer, <a href="https://www.upstage.ai/">Upstage</a><br>
-        Research collaborator, Decision Making Lab, Seoul National University</p>
+      <p class="role"><span>AI Research Engineer, <a href="https://www.upstage.ai/">Upstage</a></span>
+        <span>Research collaborator with <a href="https://minoh.io/">Prof.&nbsp;Min-hwan Oh</a>, Seoul National University</span></p>
       <nav class="links" aria-label="Profiles">
         <a href="mailto:hyungkyu0119@snu.ac.kr">Email</a>
         <a href="assets/Hyungkyu_Kang_CV.pdf">CV</a>
@@ -37,16 +35,18 @@
 
   <section aria-labelledby="about">
     <h2 id="about">About</h2>
-    <p>I work on reinforcement learning (RL). At Upstage I develop data and RL training recipes for
-      post-training large language models, and I continue my research with
-      Prof.&nbsp;Min-hwan Oh at Seoul National University, where I received a B.S. in Mechanical Engineering
-      and Computer Science in 2025.</p>
-    <p><strong>My research asks what it takes for ideas from RL to work at scale.</strong> This is a golden
-      age for RL, yet its success rests on only a fraction of the ideas the RL framework offers. Many others,
-      such as general critics that work across domains, TD learning, and offline RL, have yet to scale to the
-      real world. In my view, RL as online learning has scaled, but RL as sequential decision making has not.
-      I am particularly interested in how state representations and policy pretraining from reward-free data
-      can change that.</p>
+    <p>I am an AI Research Engineer at Upstage, where I work on reinforcement learning (RL) for
+      post-training large language models. I also continue my research with
+      <a href="https://minoh.io/">Prof.&nbsp;Min-hwan Oh</a> at Seoul National University, where I received my
+      B.S. in Mechanical Engineering and Computer Science in 2025.</p>
+    <p>My work has covered RL from theory to scale: I have proved sample complexity bounds for offline
+      preference-based RL, studied how value functions generalize in goal-conditioned RL, and trained
+      language models of up to 250B parameters with RL. Across all three, I keep returning to one goal.
+      Today's large-scale successes draw on only a small part of what RL offers; critics that transfer across
+      domains, TD learning, and learning from offline data have yet to work at that scale.
+      <strong>I want to understand what these ideas need in order to work in the real world, and to build
+      methods that provide it.</strong> My current interests are state representations that capture the
+      structure of sequential decision making, and policy pretraining from reward-free data.</p>
   </section>
 
   <section aria-labelledby="publications">
@@ -58,6 +58,7 @@
         <div class="pub">
           <a class="title" href="https://arxiv.org/abs/2605.20865">Multi-Step Likelihood-Ratio Correction for Reinforcement Learning with Verifiable Rewards</a>
           <p class="authors">Deokgyu Yoon*, <strong>Hyungkyu Kang*</strong>, Joongkyu Lee*, Byeongchan Kim, Gyungin Shin, Sungrae Park, Min-hwan Oh</p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2605.20865">arXiv</a><a href="https://github.com/oh-lab/NFPO">Code</a></p>
           <p class="tldr">GRPO pairs token-level importance weights with sequence-level advantages. Correcting the weights over a few future tokens exposes a bias–variance trade-off and speeds up RL training of language models.</p>
         </div>
       </li>
@@ -66,6 +67,7 @@
         <div class="pub">
           <a class="title" href="https://proceedings.mlr.press/v306/kang26f.html">Latent Representation Alignment for Offline Goal-Conditioned Reinforcement Learning</a>
           <p class="authors"><strong>Hyungkyu Kang*</strong>, Byeongchan Kim*, Min-hwan Oh</p>
+          <p class="pub-links"><a href="https://proceedings.mlr.press/v306/kang26f.html">Paper</a><a href="https://github.com/oh-lab/LAVL">Code</a></p>
           <p class="tldr">Value functions in offline goal-conditioned RL often generalize by input similarity instead of temporal distance. A critic that scores state–goal pairs by a latent distance reduces these errors and improves long-horizon tasks by large margins.</p>
         </div>
       </li>
@@ -74,6 +76,7 @@
         <div class="pub">
           <a class="title" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/acfb7849f3397b7dd06a760ebdd6ff8b-Abstract-Conference.html">Offline Preference-Based Value Optimization</a>
           <p class="authors"><strong>Hyungkyu Kang</strong>, Min-hwan Oh</p>
+          <p class="pub-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/acfb7849f3397b7dd06a760ebdd6ff8b-Abstract-Conference.html">Paper</a></p>
           <p class="tldr">A simple value-learning algorithm for offline preference-based RL with sample complexity guarantees and strong continuous-control performance.</p>
         </div>
       </li>
@@ -82,7 +85,8 @@
         <div class="pub">
           <a class="title" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/3469b211b829b39d2b0cfd3b880a869c-Abstract-Conference.html">Adversarial Policy Optimization for Offline Preference-based Reinforcement Learning</a>
           <p class="authors"><strong>Hyungkyu Kang</strong>, Min-hwan Oh</p>
-          <p class="tldr">Reparameterizing rewards through value functions removes a layer of optimization, giving a practical offline preference-based RL algorithm with a sharp sample complexity bound.</p>
+          <p class="pub-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/3469b211b829b39d2b0cfd3b880a869c-Abstract-Conference.html">Paper</a><a href="https://github.com/oh-lab/APPO">Code</a></p>
+          <p class="tldr">Earlier theory for offline preference-based RL relied on computationally intractable confidence sets to stay conservative. APPO frames the problem as a two-player game between a policy and a model, giving the first algorithm that is both statistically efficient and practical to run.</p>
         </div>
       </li>
     </ol>
@@ -94,6 +98,8 @@
         <div class="pub">
           <a class="title" href="https://arxiv.org/abs/2607.20062">Solar Open 2 Technical Report</a>
           <p class="authors">Sungrae Park et al. (including <strong>Hyungkyu Kang</strong>)</p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2607.20062">arXiv</a></p>
+          <p class="tldr">A 250B-parameter (15B active) Mixture-of-Experts language model with a 1M-token context window, built for long-horizon agentic tasks.</p>
         </div>
       </li>
     </ol>
@@ -113,9 +119,8 @@
       <li>
         <span class="when">2023 – now</span>
         <div>
-          <p class="what"><strong>Decision Making Lab</strong>, Seoul National University</p>
-          <p class="detail">Research Intern (Mar 2023 – Feb 2026); research collaborator since. Advisor:
-            Prof.&nbsp;Min-hwan Oh.</p>
+          <p class="what"><strong>Seoul National University</strong>, research group of Prof.&nbsp;Min-hwan Oh</p>
+          <p class="detail">Research Intern (Mar 2023 – Feb 2026); research collaborator since.</p>
         </div>
       </li>
       <li>

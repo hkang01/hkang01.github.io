@@ -68,6 +68,7 @@ h1 {
   margin: 0 0 10px;
 }
 .role { color: var(--muted); margin: 0 0 16px; }
+.role span { display: block; text-wrap: balance; }
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -118,6 +119,7 @@ h3 {
   margin-bottom: 4px;
 }
 .authors { font-size: 0.93rem; margin: 0 0 4px; }
+.pub-links { font-size: 0.86rem; font-weight: 600; margin: 0 0 4px; display: flex; gap: 14px; }
 .tldr, .detail { color: var(--muted); font-size: 0.93rem; margin: 0; }
 .what { margin: 0 0 2px; }
 
