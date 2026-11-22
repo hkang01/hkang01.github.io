@@ -69,6 +69,7 @@ h1 {
 }
 .role { color: var(--muted); margin: 0 0 16px; }
 .role span { display: block; text-wrap: balance; }
+.role a { white-space: nowrap; }
 .links {
   display: flex;
   flex-wrap: wrap;
